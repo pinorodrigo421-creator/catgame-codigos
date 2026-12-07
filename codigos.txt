@@ -1,0 +1,44 @@
+# CatGame - codigos secretos
+#
+# Esta es la lista que se baja el juego. Para poner o quitar un codigo se
+# edita este archivo y se guarda; a los pocos minutos vale en todos los
+# moviles, sin sacar una version nueva.
+#
+# UNA LINEA POR CODIGO:
+#
+#     PALABRA   que-da   cuanto   [desde AAAA-MM-DD]   [hasta AAAA-MM-DD]
+#
+# Lo que puede dar:
+#
+#     pescados   cuanto = cuantos pescados
+#     sombrero   cuanto = 1 gorra, 2 gorro de lana, 3 chistera,
+#                         4 sombrero de paja, 5 casco, 6 corona
+#     poder      cuanto = 0 pulmones, 1 iman, 2 zarpa, 3 escudo
+#     corazon    cuanto = cuantos corazones
+#     vidas      cuanto = 0 (llena las vidas)
+#
+# Las lineas vacias y las que empiezan por # no cuentan. Una linea mal escrita
+# se salta sola y las demas siguen valiendo.
+#
+# OJO, ESTA LISTA MANDA ENTERA: lo que este aqui son los codigos que hay. Un
+# codigo que se borre de aqui deja de valer en todos los moviles, y por eso
+# los ocho de siempre estan escritos abajo.
+#
+# PARA ESCONDER UNA PALABRA, en el Unity: menu Gato > Hacer un codigo secreto.
+# Escribe la linea con "clave:" delante y las letras revueltas, para que quien
+# abra este enlace no pueda leerla. Apunta en otro sitio que palabra era.
+
+MICHI        pescados  150
+PINOGAMES    pescados  500
+CATGAME      pescados  250
+CORONA       sombrero  6
+CASCO        sombrero  5
+IMAN         poder     1
+CORAZON      corazon   1
+NUEVEVIDAS   vidas     0
+
+# Un evento es un codigo con fechas. Este da 1000 pescados del 20 al 26 de
+# diciembre, los dos dias incluidos, y se apaga solo el 27. Quitale la # de
+# delante para encenderlo.
+#
+# NAVIDAD    pescados  1000  desde 2026-12-20  hasta 2026-12-26

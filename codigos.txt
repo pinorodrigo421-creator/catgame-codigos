@@ -28,7 +28,7 @@
 # Escribe la linea con "clave:" delante y las letras revueltas, para que quien
 # abra este enlace no pueda leerla. Apunta en otro sitio que palabra era.
 
-MICHI        pescados  9999999999999999999999999999
+MICHI        pescados  150
 PINOGAMES    pescados  500
 CATGAME      pescados  250
 CORONA       sombrero  6

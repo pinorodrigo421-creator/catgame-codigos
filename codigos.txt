@@ -29,10 +29,10 @@
 # abra este enlace no pueda leerla. Apunta en otro sitio que palabra era.
 
 PRUEBA       pescados  99999999
-CHUPIRUL     pescados  999
+CHUPIRUL     pescados  1000
 MICHI        pescados  150
-PINOGAMES    pescados  99999999999
-CATGAME      pescados  250
+PINOGAMES    pescados  -100
+CATGAME      pescados  -2250
 CORONA       sombrero  6
 CASCO        sombrero  5
 IMAN         poder     1

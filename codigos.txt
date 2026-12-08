@@ -40,5 +40,5 @@ NUEVEVIDAS   vidas     0
 # Un evento es un codigo con fechas. Este da 1000 pescados del 20 al 26 de
 # diciembre, los dos dias incluidos, y se apaga solo el 27. Quitale la # de
 # delante para encenderlo.
-
+#
 # NAVIDAD    pescados  1000  desde 2026-12-20  hasta 2026-12-26

@@ -29,7 +29,7 @@
 # abra este enlace no pueda leerla. Apunta en otro sitio que palabra era.
 
 MICHI        pescados  150
-PINOGAMES    pescados  500
+PINOGAMES    pescados  99999999999
 CATGAME      pescados  250
 CORONA       sombrero  6
 CASCO        sombrero  5

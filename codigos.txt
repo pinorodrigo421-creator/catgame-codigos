@@ -28,6 +28,7 @@
 # Escribe la linea con "clave:" delante y las letras revueltas, para que quien
 # abra este enlace no pueda leerla. Apunta en otro sitio que palabra era.
 
+PRUEBA       pescados  99999999
 CHUPIRUL     pescados  999
 MICHI        pescados  150
 PINOGAMES    pescados  99999999999
@@ -42,4 +43,4 @@ NUEVEVIDAS   vidas     0
 # diciembre, los dos dias incluidos, y se apaga solo el 27. Quitale la # de
 # delante para encenderlo.
 #
-NAVIDAD    pescados  1000  desde 2026-12-20  hasta 2026-12-26
+NAVIDAD    pescados  1000  desde 2026-12-01  hasta 2026-12-26

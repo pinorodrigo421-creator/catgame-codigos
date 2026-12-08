@@ -28,11 +28,11 @@
 # Escribe la linea con "clave:" delante y las letras revueltas, para que quien
 # abra este enlace no pueda leerla. Apunta en otro sitio que palabra era.
 
-PRUEBA       pescados  99999999
+PRUEBA       pescados  100
 CHUPIRUL     pescados  1000
 MICHI        pescados  150
-PINOGAMES    pescados  -100
-CATGAME      pescados  -2250
+PINOGAMES    pescados  100
+CATGAME      pescados  250
 CORONA       sombrero  6
 CASCO        sombrero  5
 IMAN         poder     1

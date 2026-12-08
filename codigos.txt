@@ -34,7 +34,7 @@ CATGAME      pescados  250
 CORONA       sombrero  6
 CASCO        sombrero  5
 IMAN         poder     1
-CORAZON      corazon   1
+CORAZON      corazon   999
 NUEVEVIDAS   vidas     0
 
 # Un evento es un codigo con fechas. Este da 1000 pescados del 20 al 26 de

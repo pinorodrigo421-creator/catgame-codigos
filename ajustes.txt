@@ -113,7 +113,7 @@
 # vidas.pack0   15
 # vidas.pack1   28
 # vidas.pack2   65
-# vidas.pack3   120
+# vidas.pack3   130
 # vidas.pack4   900
 
 # Los sombreros. El 0 es "sin sombrero" y no se vende.

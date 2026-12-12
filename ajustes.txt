@@ -1,0 +1,153 @@
+# CatGame - ajustes del juego
+#
+# Los numeros del juego, para poder cambiarlos sin sacar una version nueva.
+# Se edita este archivo, se guarda, y a los pocos minutos vale en todos los
+# moviles. Tambien desde el navegador del movil.
+#
+# UNA LINEA POR AJUSTE:
+#
+#     clave   valor   [desde AAAA-MM-DD]   [hasta AAAA-MM-DD]
+#
+# Las lineas vacias y las que empiezan por # no cuentan. Una linea mal escrita
+# se salta sola y las demas siguen valiendo.
+#
+# LO QUE NO ESTE AQUI SE QUEDA COMO VIENE EN EL JUEGO. Este archivo no tiene
+# que estar completo: lo normal es que casi todo este comentado con # y solo
+# se descomente lo que se quiera mover. Borrar una linea devuelve el numero de
+# siempre.
+#
+# CADA NUMERO TIENE UN TOPE dentro del juego. Si te pasas, se queda en el
+# borde: una errata de un cero de mas no puede dejar a nadie esperando cuatro
+# dias por una vida.
+
+
+# ------------------------------------------------------------------
+#  EL RECADO DEL MENU
+# ------------------------------------------------------------------
+#
+# Sale en un cartel debajo de los botones del menu. EN MAYUSCULAS Y SIN
+# TILDES: las letras del juego no tienen minusculas, y con una sola que falte
+# la frase entera cambia de tipografia. Unas cuarenta letras.
+#
+# Para quitarlo, se vuelve a poner la # delante.
+
+# aviso   NIVEL NUEVO EL VIERNES
+
+# Si le pones un enlace, el cartel se puede tocar y lo abre.
+
+# aviso.url   https://drive.google.com/
+
+# Un aviso con fechas aparece y se va solo:
+
+# aviso   FIN DE SEMANA DE PESCADO DOBLE   desde 2026-12-19   hasta 2026-12-21
+
+
+# ------------------------------------------------------------------
+#  AVISAR DE UNA VERSION NUEVA
+# ------------------------------------------------------------------
+#
+# El juego compara su propio numero con este. Si el de aqui es mayor, pone en
+# el menu "HAY UNA VERSION NUEVA: <nombre>".
+#
+# El numero es el CODIGO de version que escribe Builder al exportar el APK (la
+# consola de Unity lo dice: "codigo de version: 156"). El nombre es como se
+# llama el archivo en Drive.
+#
+# Hay que acordarse de subirlo al publicar una version nueva, y de poner el
+# enlace de la carpeta de Drive arriba en aviso.url.
+
+# version.codigo   157
+# version.nombre   V150
+
+
+# ------------------------------------------------------------------
+#  LAS VIDAS
+# ------------------------------------------------------------------
+#
+# vidas.base      con cuantas se empieza y hasta cuantas rellena el reloj
+#                 (de fabrica 5, tope 99)
+# vidas.minutos   lo que tarda en entrar cada vida
+#                 (de fabrica 10, tope 1440, o sea un dia)
+
+# vidas.base      5
+# vidas.minutos   10
+
+
+# ------------------------------------------------------------------
+#  EL ANUNCIO POR UNA VIDA
+# ------------------------------------------------------------------
+#
+# anuncios.pordia   cuantos se pueden ver al dia. CERO ES SIN TOPE, que es
+#                   como esta hoy (de fabrica 0, tope 99)
+# anuncios.premio   vidas que da cada uno (de fabrica 1)
+
+# anuncios.pordia   5
+# anuncios.premio   1
+
+
+# ------------------------------------------------------------------
+#  EL REGALO DIARIO
+# ------------------------------------------------------------------
+#
+# Pescados que regala una vez al dia (de fabrica 50).
+
+# regalo.pescados   50
+
+
+# ------------------------------------------------------------------
+#  LOS PRECIOS DE LA TIENDA
+# ------------------------------------------------------------------
+#
+# Los corazones: el precio del primero. Los siete salen de ahi (100, 200,
+# 300...), asi que este numero los mueve todos (de fabrica 100).
+
+# corazon.precio   100
+
+# Entrenar a los gatos: lo que cuesta la primera mejora, y lo que sube cada
+# vez. Los cinco niveles son 50, 100, 150, 200 y 250 (de fabrica 50).
+
+# mejoras.precio   50
+
+# Los paquetes de vidas, de 1, 2, 5, 10 y 99 vidas.
+
+# vidas.pack0   15
+# vidas.pack1   28
+# vidas.pack2   65
+# vidas.pack3   120
+# vidas.pack4   900
+
+# Los sombreros. El 0 es "sin sombrero" y no se vende.
+
+# sombrero.precio1   15     gorra
+# sombrero.precio2   20     gorro de lana
+# sombrero.precio3   25     chistera
+# sombrero.precio4   30     sombrero de paja
+# sombrero.precio5   40     casco
+# sombrero.precio6   55     corona
+
+# Los poderes.
+
+# poder.precio0   90     pulmones de gato
+# poder.precio1   130    iman de pescados
+# poder.precio2   170    zarpa larga
+# poder.precio3   220    escudo de calle
+
+
+# ------------------------------------------------------------------
+#  EVENTOS
+# ------------------------------------------------------------------
+#
+# pescados.x   por cuanto se multiplica lo que pagan los niveles al terminarlos
+#              (de fabrica 1, tope 5)
+#
+# No toca las estrellas: esas siguen mirando cuantos pescados cogiste de
+# verdad, asi que un fin de semana doble no regala estrellas.
+#
+# Las fechas las juzga el reloj de GitHub y no el del telefono, asi que
+# adelantar la hora del movil no abre el evento.
+#
+# LOS EVENTOS VAN AL FINAL DEL ARCHIVO. Si una clave sale dos veces, manda la
+# de mas abajo: asi se puede dejar el precio de siempre arriba y el del evento
+# aqui, y al pasar la fecha vuelve solo el de arriba.
+
+# pescados.x   2   desde 2026-12-24   hasta 2026-12-26

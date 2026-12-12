@@ -31,7 +31,7 @@
 #
 # Para quitarlo, se vuelve a poner la # delante.
 
-# aviso   NIVEL NUEVO EL VIERNES
+aviso   PROBANDO EL CARTEL
 
 # Si le pones un enlace, el cartel se puede tocar y lo abre.
 
